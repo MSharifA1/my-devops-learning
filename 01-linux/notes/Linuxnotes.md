@@ -13,6 +13,7 @@ When creating a new note, you can use this structure:
 
 - sudo bypasses permission denials
 - the man page is the system's manual. Allowing the programmer to have a greater understanding of commands 
+- >> apppend option preents the removal of text prevously stored in file
 
 ## Commands
 
@@ -23,11 +24,14 @@ rmdir - removes directory/folder
 touch - create file
 nano - open file
 rm - removee file
+echo - Display a line of text
+cat - displays the contents of a file or combines multiple files.
+grep - searches for specific words or patterns in files and displays the matching lines.
 
 ## Examples
 
 (code examples)
- 
+ -
 ali@WinTab:~/.coderco-dotfiles$ cd ..
 ali@WinTab:~$ ls
 Downloads  my-devops-learning
@@ -48,7 +52,16 @@ ali@WinTab:~$ ls -a
 .azure  .cache         .docker            .lesshst    .secretfile  .zshrc
 ali@WinTab:~$
 
-
+ali@WinTab:~$ touch file.txt
+ali@WinTab:~$ echo "Hello World" > file.txt
+ali@WinTab:~$ cat file.txt
+Hello World
+ali@WinTab:~$ echo "Second line test" >> file.txt
+ali@WinTab:~$ grep "Hello" file.txt
+Hello World
+ali@WinTab:~$ grep "test" file.txt
+Second line test
+ali@WinTab:~$
 ## What I Learned
 
 (your own summary)
