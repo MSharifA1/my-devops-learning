@@ -14,7 +14,7 @@ When creating a new note, you can use this structure:
 - sudo bypasses permission denials
 - the man page is the system's manual. Allowing the programmer to have a greater understanding of commands 
 - >> apppend option preents the removal of text prevously stored in file
-
+- To set zsh as the default shell, run the chsh -s /bin/zsh command. This may throwback an error so run sudo to override. After successsfully running the command line, if you run echo $SHELL, the shell may not be displaying the newly chaned default shell, i.e. /bin/bash . So restart terminal and run the echo command, you'll get /bin/zsh correctly as default shell
 ## Commands
 
 ls - lists files
@@ -27,7 +27,8 @@ rm - removee file
 echo - Display a line of text
 cat - displays the contents of a file or combines multiple files.
 grep - searches for specific words or patterns in files and displays the matching lines.
-
+SHELL - User Interface that provides acce-ss to OS services (translates commands to actions) 
+chsh - changes login shell
 ## Examples
 
 (code examples)
