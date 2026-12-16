@@ -109,3 +109,42 @@ Sample output:
 
 - Completed exercises: 4/4 attempted.
 - Status: Passed.
+
+# Lab 02: Head, Tail and Pipes
+
+## Objective
+
+Select lines from a 15-line file using line counts and pipes.
+
+## Commands Used
+
+- `head -n 5 multiline.txt` - Display the first five lines.
+- `tail -n 3 multiline.txt` - Display the last three lines.
+- `tail -n 8 multiline.txt` - Display the last eight lines.
+- `head -n 10 multiline.txt | tail -n 5` - Display lines 6–10.
+- `tail -n +8 multiline.txt` - Display lines 8–15.
+
+## Challenges
+
+- Giving `tail` the filename again after a pipe makes it read the original file. Leaving out the filename lets it read the output from `head`.
+
+## Result
+
+- Completed exercises: 5/5 attempted.
+- Status: Passed.
+- [ ] Exercise 6 - Use two pipes to filter lines 5–12 for lowercase `v`.
+
+# Lab 03: Copying, Moving and Removing Files
+
+## Result
+
+- Exercise 1 - Copying files (3/4). Verified all three files inside `backup/original`. Initially created both directories outside `linux-practise`.
+- [x] Exercise 2 - Moving and renaming (4/4). Verified `production` contains `app.txt` and `production.log`, and `original` contains only `settings.txt`.
+- [x] Exercise 3 - Recursive copying and removal (4/4). Created `archive/old.log`, copied with `cp -r production production.backup` and ran `rm -r production`. After deletion, `ls -R production.backup` confirmed `app.txt`, `production.log` and `archive/old.log`. Next time, check before deleting.
+- Total score - 11/12.
+
+## Challenges
+
+- Tried using `>` with a directory. Changed into `original` before using `touch` to create the files.
+- Returned to the parent directory so the source path resolved, then added `-r` to copy the directory.
+- Renamed the wrong file and reversed the change with `mv settings.txt logs.txt`. Corrected `configs.txt` to `config.txt` after checking the listing.
