@@ -102,3 +102,25 @@ ali@WinTab:~$
 - Recursive means visiting every level of a directory tree. `cp -r` copies the tree and `rm -r` removes its contents before removing the directory itself.
 - On the same filesystem, `mv` usually changes the directory name or location in one operation. Across filesystems it handles copying and removal automatically.
 - Before removing the original, use `ls -R production.backup` to check the copied filenames and subdirectories. Plain `ls` in the parent only shows the backup directory name.
+
+### Vim navigation
+
+- Press `Esc` to enter Normal mode.
+- Use `h` for left, `j` for down, `k` for up and `l` for right.
+- `w` moves forward to a word start, `e` moves forward to a word end and `b` moves backward to a word start.
+- From the `T` in `This is the`, press `w` to reach the `i` in `is`, then `e` to reach its `s`.
+- `G` jumps to the last line of the file. `gg` jumps to the first line.
+- `$` moves to the last character of the current line. `0` moves to the first column.
+- `3j` moves down three lines and `7k` moves up seven. These movements depend on the starting line.
+- `10G` jumps directly to line 10 and `2gg` jumps directly to line 2.
+
+### Vim editing
+
+- `i` inserts before the cursor and `a` appends after it. `I` starts at the first non-blank character and `A` appends at the end of the line.
+- `o` opens a line below and `O` opens one above. Press `Esc` to return to Normal mode and use `:w` to save.
+- `x` deletes the character under the cursor. From the start of `learning Linux`, `dw` removes `learning` and the following space.
+- `dd` deletes the current line. Press `u` to undo the last change.
+- `yy` copies (yanks) the current line. `2yy` copies it and the next line.
+- After copying a whole line, `p` pastes below the current line and `P` pastes above it.
+- `:q` quits when there are no unsaved changes. `:wq` saves and quits.
+- `:q!` discards unsaved edits when closing the file in its only window. In the lab, this lets you undo the deletion of two lines by reopening the saved four-line file.

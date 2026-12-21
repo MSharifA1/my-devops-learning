@@ -148,3 +148,23 @@ Select lines from a 15-line file using line counts and pipes.
 - Tried using `>` with a directory. Changed into `original` before using `touch` to create the files.
 - Returned to the parent directory so the source path resolved, then added `-r` to copy the directory.
 - Renamed the wrong file and reversed the change with `mv settings.txt logs.txt`. Corrected `configs.txt` to `config.txt` after checking the listing.
+
+# Lab 04: Vim Navigation
+
+## Result
+
+- [ ] Exercise 1 - Basic movement (3/4). Reached line 4 on `n` (column 3). Target is `i` (column 2).
+- [x] Exercise 2 - Word navigation (4/4). From `This`, used `w e w b b` to reach `i` in `is`, then `s`, then `t` in `the`, then back through `is` to `T` in `This`.
+- [x] Exercise 3 - Line navigation (4/4). Used `G`, `$`, `0` and `gg` in order.
+- [x] Exercise 4 - Efficient navigation (4/4). Used `10G`, `3j`, `7k` and `2gg`. Confirmed that `10G` reached line 10 on retry.
+- Total score - 15/16.
+
+# Lab 05: Vim Editing
+
+## Progress in devops.txt
+
+- Exercise 1 - Inserting and appending (4/4, self-reported). Added text at both ends of the first line and opened a second line.
+- Exercise 2 - Deleting text (4/4, self-reported). Removed the comma and `learning`, then deleted and restored the second line.
+- [x] Exercise 3 - Copying and pasting whole lines (4/4). All four lines matched the expected order.
+- [x] Exercise 4 - Saving and quitting (4/4 based on final output). The saved file contained the first two lines in order.
+- Total score - 16/16.

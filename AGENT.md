@@ -121,10 +121,18 @@ Key lessons:
 
 ## Current Pending Exercise
 
+### Vim editing
+
+- Exercises 1 and 2 scored 8/8 combined (self-reported). Exercise 3 scored 4/4. Exercise 4 scored 4/4 based on final output. Total 16/16. Resume the pending pipes exercise. Accept a brief result confirmation without a keystroke log.
+
+### Vim navigation
+
+- Exercise 1 scored 3/4 pending column correction. Exercise 2 scored 4/4. Exercise 3 scored 4/4. Exercise 4 scored 4/4 after confirming 10G reached line 10. Total 15/16.
+
 ### File management (completed)
 
 - Copying files scored 3/4. Moving and renaming scored 4/4.
-- Recursive copying and removal scored 4/4. Lab 03 total 11/12. Backup structure verified after deletion. Resume the pending pipes exercise.
+- Recursive copying and removal scored 4/4. Lab 03 total 11/12. Backup structure verified after deletion.
 
 ### Pipes exercise still pending
 
