@@ -168,3 +168,39 @@ Select lines from a 15-line file using line counts and pipes.
 - [x] Exercise 3 - Copying and pasting whole lines (4/4). All four lines matched the expected order.
 - [x] Exercise 4 - Saving and quitting (4/4 based on final output). The saved file contained the first two lines in order.
 - Total score - 16/16.
+
+# Lab 06: Users and Groups
+
+## Progress
+
+- [x] Exercise 1 - Create and verify two test accounts (4/4).
+- [x] Exercise 2 - Both users joined `devteam` and retained their existing memberships (4/4).
+- [x] Exercise 3 - Removed both accounts, their home directories and the test group (4/4).
+- Total score - 12/12.
+
+## Output before adding devteam
+
+```text
+$ id devtest1
+uid=1002(devtest1) gid=1002(devtest1) groups=1002(devtest1),100(users)
+$ id devtest2
+uid=1003(devtest2) gid=1003(devtest2) groups=1003(devtest2),100(users)
+```
+
+## Output after adding devteam
+
+```text
+$ groups devtest1 devtest2
+devtest1 : devtest1 users devteam
+devtest2 : devtest2 users devteam
+```
+
+## Offboarding and verification
+
+- Ran `sudo gpasswd -d devtest1 devteam`. Then `getent group devteam` returned `devteam:x:1004:devtest2`, leaving only the second user listed.
+- Corrected `-- remove-home` to `--remove-home` and ran `sudo deluser --remove-home` for each test account.
+- Ran `sudo groupdel devteam`. Both account lookups and the group lookup returned status 2 (entry not found). Neither home directory remained under `/home`.
+
+## Challenges
+
+- `grep /etc/group` waited for input. Pressed `Ctrl+C` and used `grep devteam /etc/group` to supply both the pattern and the file.

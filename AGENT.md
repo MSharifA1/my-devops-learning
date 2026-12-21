@@ -121,9 +121,13 @@ Key lessons:
 
 ## Current Pending Exercise
 
+### Users and groups
+
+- Lab 06 completed with 12/12. Both test users, home directories and devteam were removed. Resume the pending pipes exercise.
+
 ### Vim editing
 
-- Exercises 1 and 2 scored 8/8 combined (self-reported). Exercise 3 scored 4/4. Exercise 4 scored 4/4 based on final output. Total 16/16. Resume the pending pipes exercise. Accept a brief result confirmation without a keystroke log.
+- Exercises 1 and 2 scored 8/8 combined (self-reported). Exercise 3 scored 4/4. Exercise 4 scored 4/4 based on final output. Total 16/16. Accept a brief result confirmation without a keystroke log.
 
 ### Vim navigation
 

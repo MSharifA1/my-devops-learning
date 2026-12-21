@@ -124,3 +124,12 @@ ali@WinTab:~$
 - After copying a whole line, `p` pastes below the current line and `P` pastes above it.
 - `:q` quits when there are no unsaved changes. `:wq` saves and quits.
 - `:q!` discards unsaved edits when closing the file in its only window. In the lab, this lets you undo the deletion of two lines by reopening the saved four-line file.
+
+### Users and groups
+
+- `id devtest1` shows the user ID (`uid`), primary group ID (`gid`) and all group memberships (`groups`).
+- Each test account has its own primary group. Both belong to the supplementary group `users` (GID 100).
+- `groups devtest1 devtest2` lists memberships for both accounts, one user per line. Compare with the earlier `id` output to check that existing groups are still present.
+- `sudo gpasswd -d devtest1 devteam` removes one group membership while keeping the account.
+- On Debian, `sudo deluser devtest1` normally keeps the home directory. `sudo deluser --remove-home devtest1` also deletes it. Keep the option together as one argument.
+- `sudo groupdel devteam` deletes the group. Check with `getent group devteam`. Use `getent passwd devtest1` to check an account.
